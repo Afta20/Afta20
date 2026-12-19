@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346" width="960" height="346" role="img" aria-labelledby="svg-title svg-desc">
   <title id="svg-title">@Afta20 Telemetry &amp; Manifest-Verified Stack</title>
-  <desc id="svg-desc">255 yearly contributions (224 commits, 4 PRs, 0 reviews) and manifest-verified tech stack.</desc>
+  <desc id="svg-desc">260 yearly contributions (228 commits, 5 PRs, 0 reviews) and manifest-verified tech stack.</desc>
   <defs>
     <style>
     .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -45,14 +45,14 @@
     <rect x="203" y="26" width="95" height="20" rx="10" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
     <text x="250.5" y="39.3" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="600" fill="#1a7f37">LIVE GRAPHQL</text>
   </g>
-  <text x="34" y="84" class="font-sans" font-size="32" font-weight="700" fill="#1f2328">255</text>
+  <text x="34" y="84" class="font-sans" font-size="32" font-weight="700" fill="#1f2328">260</text>
   <text x="101" y="82" class="font-sans" font-size="12" fill="#636c76">contributions / yr</text>
   <rect x="32" y="102" width="128" height="46" rx="8" fill="#ffffff" stroke="#e5e9ef" stroke-width="1"/>
   <text x="44" y="120" class="font-sans" font-size="10.5" fill="#636c76">Commits</text>
-  <text x="44" y="139" class="font-mono" font-size="15" font-weight="700" fill="#0969da">224</text>
+  <text x="44" y="139" class="font-mono" font-size="15" font-weight="700" fill="#0969da">228</text>
   <rect x="170" y="102" width="128" height="46" rx="8" fill="#ffffff" stroke="#e5e9ef" stroke-width="1"/>
   <text x="182" y="120" class="font-sans" font-size="10.5" fill="#636c76">Pull Requests</text>
-  <text x="182" y="139" class="font-mono" font-size="15" font-weight="700" fill="#1a7f37">4</text>
+  <text x="182" y="139" class="font-mono" font-size="15" font-weight="700" fill="#1a7f37">5</text>
   <rect x="32" y="156" width="128" height="46" rx="8" fill="#ffffff" stroke="#e5e9ef" stroke-width="1"/>
   <text x="44" y="174" class="font-sans" font-size="10.5" fill="#636c76">Reviews</text>
   <text x="44" y="193" class="font-mono" font-size="15" font-weight="700" fill="#9a6700">0</text>
@@ -65,14 +65,14 @@
   <rect x="56" y="298" width="16" height="6" rx="3" fill="#d0d7de" class="spark-bar spark-1"/>
   <rect x="78" y="298" width="16" height="6" rx="3" fill="#d0d7de" class="spark-bar spark-2"/>
   <rect x="100" y="298" width="16" height="6" rx="3" fill="#d0d7de" class="spark-bar spark-3"/>
-  <rect x="122" y="246" width="16" height="58" rx="3" fill="#1a7f37" class="spark-bar spark-4"/>
+  <rect x="122" y="269" width="16" height="35" rx="3" fill="#1a7f37" class="spark-bar spark-4"/>
   <rect x="144" y="298" width="16" height="6" rx="3" fill="#1a7f37" class="spark-bar spark-5"/>
   <rect x="166" y="298" width="16" height="6" rx="3" fill="#1a7f37" class="spark-bar spark-6"/>
   <rect x="188" y="298" width="16" height="6" rx="3" fill="#1a7f37" class="spark-bar spark-7"/>
-  <rect x="210" y="265" width="16" height="39" rx="3" fill="#0969da" class="spark-bar spark-8"/>
+  <rect x="210" y="281" width="16" height="23" rx="3" fill="#0969da" class="spark-bar spark-8"/>
   <rect x="232" y="298" width="16" height="6" rx="3" fill="#0969da" class="spark-bar spark-9"/>
   <rect x="254" y="298" width="16" height="6" rx="3" fill="#0969da" class="spark-bar spark-10"/>
-  <rect x="276" y="298" width="16" height="6" rx="3" fill="#0969da" class="spark-bar spark-11"/>
+  <rect x="276" y="246" width="16" height="58" rx="3" fill="#0969da" class="spark-bar spark-11"/>
   <text x="34" y="318" class="font-mono" font-size="9.5" fill="#636c76">-12w</text>
   <text x="296" y="318" text-anchor="end" class="font-mono" font-size="9.5" fill="#636c76">Now</text>
   <rect x="328" y="16" width="364" height="314" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>

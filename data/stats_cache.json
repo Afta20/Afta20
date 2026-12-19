@@ -2,9 +2,9 @@
   "username": "Afta20",
   "data_source": "github_graphql",
   "contributions": {
-    "total_contributions": 255,
-    "commits": 224,
-    "pull_requests": 4,
+    "total_contributions": 260,
+    "commits": 228,
+    "pull_requests": 5,
     "issues": 0,
     "reviews": 0,
     "public_repos": 30,
@@ -20,7 +20,7 @@
       2,
       0,
       0,
-      0
+      5
     ]
   },
   "manifest_stack": [
